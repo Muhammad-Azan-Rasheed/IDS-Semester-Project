@@ -66,3 +66,4 @@ X_pred_scaled = scaler.transform(X_pred)
 if st.button("Predict Market Value"):
     prediction = model.predict(X_pred_scaled)[0]
     st.success(f"💰 Predicted Market Value: €{int(prediction):,}")
+
